@@ -9,21 +9,19 @@ https://mdstrm.com/live-stream-playlist/57d1a22064f5d85712b20dab.m3u8?PlaylistM3
 http://181.78.79.131:8000/play/a0qr
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/422_Cooperativa.png" group-title="NACIONALES",Cooperativa
 https://unlimited1-cl-isp.dps.live/coopetv/coopetv.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/429_Pudahuel_FM.png" group-title="NACIONALES",Pudahuel FM
-https://unlimited2-cl-isp.dps.live/pudahueltv/pudahueltv.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/455_Mega.png" group-title="NACIONALES",Mega
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/455_Mega.png" group-title="NACIONALES",Mega op1
 https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/455_Mega.png" group-title="NACIONALES",Mega
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/455_Mega.png" group-title="NACIONALES",Mega op2
 https://pantera1-100gb-cl-movistar.dps.live/mega/mega.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/455_Mega.png" group-title="NACIONALES",Mega
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/455_Mega.png" group-title="NACIONALES",Mega op3
 https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/1153_CHV.png" group-title="NACIONALES",CHV
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/1153_CHV.png" group-title="NACIONALES",CHV op1
 https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chv/chv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/1153_CHV.png" group-title="NACIONALES",CHV
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/1153_CHV.png" group-title="NACIONALES",CHV op2
 http://181.78.79.131:8000/play/a0r0
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/457_Canal_13.png" group-title="NACIONALES",Canal 13
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/457_Canal_13.png" group-title="NACIONALES",Canal 13 op1
 https://redirector.dps.live/hls/13cl/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/457_Canal_13.png" group-title="NACIONALES",Canal 13
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/457_Canal_13.png" group-title="NACIONALES",Canal 13 op2
 http://181.78.79.131:8000/play/a0n4
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/1054_T13.png" group-title="NACIONALES",T13
 https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8?PlaylistM3UCL
@@ -31,12 +29,6 @@ https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd
 https://unlimited1-cl-isp.dps.live/t13radio/t13radio.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/458_TV_.png" group-title="NACIONALES",TV+
 https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/1001_La_Granja_TV.png" group-title="NACIONALES",La Granja TV
-https://oracle.streaminghd.cl/8126/8126/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/69_G_Vision.png" group-title="NACIONALES",G Vision
-https://videostream.chileservidores.com:8081/tome/index.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/1600_Radio_Caldera_Vision.png" group-title="NACIONALES",Radio Caldera Vision
-https://tv.arkeo.cl:1936/kymczwbrge/kymczwbrge/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnH9WBDtiA_2bEeNfFuc_mH9QyFD32tJu2BNNm34n6RA&s" group-title="NACIONALES",MAULEVISION
 https://v2.tustreaming.cl/maulevisiontv/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/1193_13_Cultura.png" group-title="NACIONALES",13 Cultura
