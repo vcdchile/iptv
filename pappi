@@ -3,7 +3,7 @@
 http://buenatv.org:80/live/Aitor.Mun24/Aitor2024M/542570.m3u8
 #EXTINF:-1 tvg-name="TV CHILE" tvg-logo="https://i.postimg.cc/BQ2tK9vJ/Logo-de-TV-Chile.png" group-title="NACIONALES",TV CHILE Op2
 http://buenatv.org:80/live/Aitor.Mun24/Aitor2024M/542571.m3u8
-#EXTINF:-1 tvg-name="CH: TVN FHD(E)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1b/TVN2020.svg/revision/latest/scale-to-width-down/1000?cb=20210906211313" group-title="NACIONALES",TVN FHD(E)
+#EXTINF:-1 tvg-name="CHI | TVN" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1b/TVN2020.svg/revision/latest/scale-to-width-down/1000?cb=20210906211313" group-title="NACIONALES",TVN FHD(E)
 http://buenatv.org:80/live/Aitor.Mun24/Aitor2024M/171590.m3u8
 #EXTINF:-1 tvg-name="CHI | TVN" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1b/TVN2020.svg/revision/latest/scale-to-width-down/1000?cb=20210906211313" group-title="NACIONALES",TVN op1
 http://buenatv.org:80/live/Aitor.Mun24/Aitor2024M/9820.m3u8
