@@ -79,8 +79,11 @@ https://vdochile.com:3864/hybrid/play.m3u8?PlaylistM3UCL
 https://stmv7.voxtvhd.com.br/eternaltv/eternaltv/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-name="Carolina TV" tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/27_Carolina_TV.png" group-title="VIDEOS",Carolina TV
 https://mdstrm.com/live-stream-playlist/63a06468117f42713374addd.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 tvg-name="FM PLUS RADIO" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/FM_Plus_Chile_Logo_%282025%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="RADIOS",FM PLUS CHILE
+https://conectapp.misradios.cl/radio/fmplus.mp3
 #EXTINF:-1 tvg-name="RTL (solo Chile)" tvg-id="" tvg-logo="https://us0-cdn.onlineradiobox.com/img/logo/2/3432.v7.png" group-title="RADIOS",RTL (solo Chile)
-http://radio.mediadev.cl:8090/rtl_curico
+https://radio.mediadev.cl/radio/8070/rtlcurico
 #EXTINF:-1 tvg-name="Radio Favorita" tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/417_Radio_Favorita.png" group-title="RADIOS",Radio Favorita
 https://streamyes.alsolnet.com/radiofavoritatv/live/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-name="VLN(solo Chile)" tvg-id="" tvg-logo="https://cdn.m3u.cl/logo/427_Radio_Cooperativa.png" group-title="RADIOS",VLN(solo Chile)
