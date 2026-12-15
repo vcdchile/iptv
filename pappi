@@ -381,4 +381,253 @@ http://158.172.217.18:8000/play/a03a/index.m3u8
 http://181.224.200.5:2277/play/a00o/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Kids Latin America Chile (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/discovery-channel-us.png"group-title="Kids",Discovery Kids Latin America Chile (1080p)
 http://38.224.231.176:8000/play/a01j/index.m3u8
-#EXTINF:-1 tvg-name="Discovery Kids Latin America Colombia (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/discovery-channel-us.png"group-title="Kids",Discovery Kids Latin
+#EXTINF:-1 tvg-name="Discovery Kids Latin America Colombia (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/discovery-channel-us.png"group-title="Kids",Discovery Kids Latin America Colombia (1080p)
+http://38.134.250.110:8000/play/a003/index.m3u8
+#EXTINF:-1 tvg-name="Disney Channel Latin America (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-channel-us.png"group-title="Kids",Disney Channel Latin America (1080p)
+http://15.204.246.24:8080/DisneyHD/index.m3u8
+#EXTINF:-1 tvg-name="Disney Channel Latin America Center (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-channel-us.png"group-title="Kids",Disney Channel Latin America Center (1080p)
+http://181.78.8.199:8000/play/a0dn/index.m3u8
+#EXTINF:-1 tvg-name="Disney Channel Latin America Mexico (720p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-channel-us.png"group-title="Kids",Disney Channel Latin America Mexico (720p)
+http://45.166.93.156:9999/play/a0f3/index.m3u8
+#EXTINF:-1 tvg-name="Disney Channel Latin America North (576p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-channel-us.png"group-title="Kids",Disney Channel Latin America North (576p)
+http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8
+#EXTINF:-1 tvg-name="Disney Jr. Latin America (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-channel-us.png"group-title="Kids",Disney Jr. Latin America (1080p)
+http://190.14.10.19:16000/play/a02d/index.m3u8
+#EXTINF:-1 tvg-name="Disney Jr. Latin America North HD (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-channel-us.png"group-title="Kids",Disney Jr. Latin America North HD (1080p)
+http://181.78.14.26:4000/play/a073/index.m3u8
+#EXTINF:-1 tvg-name="Disney Jr. Latin America South (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-channel-us.png"group-title="Kids",Disney Jr. Latin America South (1080p)
+http://45.185.163.75:8000/play/a016/index.m3u8
+#EXTINF:-1 tvg-name="Nickelodeon en espanol"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nickelodeon-us.png"group-title="Kids",Nickelodeon en espanol
+https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8
+#EXTINF:-1 tvg-name="Nick Jr. Latin America (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nick-jr-us.png"group-title="Kids",Nick Jr. Latin America (1080p)
+https://streaming.onnethn.com/NICK_JR/playlist.m3u8
+#EXTINF:-1 tvg-name="Naruto en espanol"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="Kids",Naruto en espanol
+https://jmp2.uk/plu-5ee92e72fb286e0007285fec.m3u8
+#EXTINF:-1 tvg-name="Yu-Gi-Oh! en espanol (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="Kids",Yu-Gi-Oh! en espanol (1080p)
+https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8
+#EXTINF:-1 tvg-name="Universal TV Latin America Colombia (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/universal-tv-uk.png"group-title="Movies",Universal TV Latin America Colombia (1080p)
+http://38.134.250.110:8000/play/a006/index.m3u8
+#EXTINF:-1 tvg-name="MTV Flow Latino (720p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-us.png"group-title="MUSICA",MTV Flow Latino (720p)
+https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8
+#EXTINF:-1 tvg-name="MTV Flow Latino LatAm (720p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-us.png"group-title="MUSICA",MTV Flow Latino LatAm (720p)
+https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8
+#EXTINF:-1 tvg-name="Stingray Romance Latino (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/stingray-music-ca.png"group-title="MUSICA",Stingray Romance Latino (1080p)
+https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-name="Stingray Today's Latin Pop (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/stingray-music-ca.png"group-title="MUSICA",Stingray Today's Latin Pop (1080p)
+https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-name="88 Stereo (720p) [Not 24/7]"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/music-choice-us.png"group-title="MUSICA",88 Stereo (720p) [Not 24/7]
+http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8
+#EXTINF:-1 tvg-name="VM Latino (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-us.png"group-title="MUSICA",VM Latino (1080p)
+http://45.163.139.42:8000/play/a03d/index.m3u8
+#EXTINF:-1 tvg-name="BANDAMAX"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/bandamax-mx.png"group-title="MUSICA",BANDAMAX
+http://181.78.8.199:8000/play/a0g9/index.m3u8
+#EXTINF:-1 tvg-name="RETROMUSICA"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/1765_Retromusica_Television.png"group-title="MUSICA",RETROMUSICA
+https://vdochile.com:3864/stream/play.m3u8
+#EXTINF:-1 tvg-name="Portal FoxMix"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/31_Portal_FoxMix.png"group-title="MUSICA",Portal FoxMix
+https://panel.tvstream.cl:1936/8040/8040/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="VClassicTV Tropical"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/1255_VClassicTV_Tropical.png"group-title="MUSICA",VClassicTV Tropical
+https://5eaccbab48461.streamlock.net:1936/8076/8076/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Recuerdos Retro Radio TV"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/521_Recuerdos_Retro_Radio_TV.png"group-title="MUSICA",Recuerdos Retro Radio TV
+https://panel.tvstream.cl:1936/8034/8034/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Retro Plus TV"tvg-id="4"tvg-logo="https://cdn.m3u.cl/logo/4_Retro_Plus_TV.png"group-title="MUSICA",Retro Plus TV ✪ | CL
+https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Retro Plus TV Señal 2"tvg-id="5"tvg-logo="https://cdn.m3u.cl/logo/5_Retro_Plus_TV_Senal_2.png"group-title="MUSICA",Retro Plus TV Señal 2 ✪ | CL
+https://video06.logicahost.com.br/aretroplustv02/aretroplustv02/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Pasion Ranchera"tvg-id="1722"tvg-logo="https://cdn.m3u.cl/logo/1722_Pasion_Ranchera.png"group-title="MUSICA",Pasion Ranchera ✪ | CL
+https://tv.arkeo.cl:19360/8068/8068.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Tropical Ranchero"tvg-id="1660"tvg-logo="https://cdn.m3u.cl/logo/1660_Tropical_Ranchero.png"group-title="MUSICA",Tropical Ranchero ✪ | CL
+https://radioxxx.ddns.net/hls/stream.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="TeleZeta Tropical"tvg-id="1651"tvg-logo="https://cdn.m3u.cl/logo/1651_TeleZeta_Tropical.png"group-title="MUSICA",TeleZeta Tropical ✪ | CL
+https://video-stream.edz.cl/telezeta/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Retromusica Television"tvg-id="1765"tvg-logo="https://cdn.m3u.cl/logo/1765_Retromusica_Television.png"group-title="MUSICA",Retromusica Television ✪ | CL
+https://vdochile.com:3864/hybrid/play.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Eternal Metal"tvg-id="1312"tvg-logo="https://cdn.m3u.cl/logo/1312_Eternal_Metal.png"group-title="MUSICA",Eternal Metal | CL
+https://stmv7.voxtvhd.com.br/eternaltv/eternaltv/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Carolina TV"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/27_Carolina_TV.png"group-title="MUSICA",Carolina TV
+https://mdstrm.com/live-stream-playlist/63a06468117f42713374addd.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="MTV en Espanol"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-us.png"group-title="MUSICA",MTV en Espanol
+https://jmp2.uk/plu-5cf96d351652631e36d4331f.m3u8
+#EXTINF:-1 tvg-name="MTV HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-us.png"group-title="MUSICA",MTV HD
+http://181.78.79.131:8000/play/a0nc
+#EXTINF:-1 tvg-name="AMC en Espanol (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/amc-us.png"group-title="Peliculas",AMC en Espanol (1080p)
+https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="CBS en espanol"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="Peliculas",CBS en espanol
+https://jmp2.uk/plu-668c5cb4f01dbe0008dd4082.m3u8
+#EXTINF:-1 tvg-name="CSI: Miami en espanol"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="Peliculas",CSI: Miami en espanol
+https://jmp2.uk/plu-632b5950b515b000079e6b81.m3u8
+#EXTINF:-1 tvg-name="CSI: NY en espanol"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="Peliculas",CSI: NY en espanol
+https://jmp2.uk/plu-632b606e12a67b0007c9e371.m3u8
+#EXTINF:-1 tvg-name="Comedy Central en Espanol"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/comedy-central-us.png"group-title="Peliculas",Comedy Central en Espanol
+https://jmp2.uk/plu-5cf96dad1652631e36d43320.m3u8
+#EXTINF:-1 tvg-name="Comedy Central Latin America (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/comedy-central-us.png"group-title="Peliculas",Comedy Central Latin America (1080p)
+http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
+#EXTINF:-1 tvg-name="E! Latin America Colombia (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/e-entertainment-us.png"group-title="Peliculas",E! Latin America Colombia (1080p)
+http://38.134.250.110:8000/play/a00x/index.m3u8
+#EXTINF:-1 tvg-name="Food Network Latin America (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/food-network-us.png"group-title="Peliculas",Food Network Latin America (1080p)
+http://168.196.127.137:6001/play/a09v/index.m3u8
+#EXTINF:-1 tvg-name="HBO Family Latin America (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hbo-family-us.png"group-title="Peliculas",HBO Family Latin America (1080p)
+http://45.171.64.30:6060/play/a00k/index.m3u8
+#EXTINF:-1 tvg-name="Cine en espanol"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="Peliculas",Cine en espanol
+https://jmp2.uk/plu-5cf96b1c4f1ca3f0629f4bf0.m3u8
+#EXTINF:-1 tvg-name="TVCARiB Latino (720p) [Not 24/7]"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/latina-pe.png"group-title="Peliculas",TVCARiB Latino (720p) [Not 24/7]
+https://cdn.mycloudstream.io/hls/live/broadcast/xn44vdc5/index.m3u8
+#EXTINF:-1 tvg-name="Pasiones Latin America HD (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tlnovelas-mx.png"group-title="Peliculas",Pasiones Latin America HD (1080p)
+https://cdnbarinas.tvzamora.com/pasiones/index.m3u8
+#EXTINF:-1 tvg-name="Baby First"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/baby-first-tv-us.png"group-title="Peliculas",Baby First
+http://181.78.79.131:8000/play/a0sw
+#EXTINF:-1 tvg-name="Adult Swim"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/adult-swim-us.png"group-title="Peliculas",Adult Swim
+http://181.78.79.131:8000/play/a0pk
+#EXTINF:-1 tvg-name="AXN Latin America Andes (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/axn-es.png"group-title="Peliculas",AXN Latin America Andes (1080p)
+http://181.78.8.199:8000/play/a0cu/index.m3u8
+#EXTINF:-1 tvg-name="AXN Latin America South"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/axn-es.png"group-title="Peliculas",AXN Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8
+#EXTINF:-1 tvg-name="CineLatino (720p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cinelatino-us.png"group-title="Peliculas",CineLatino (720p)
+http://168.196.127.137:6001/play/a08o/index.m3u8
+#EXTINF:-1 tvg-name="Cinemax Latin America (720p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cinemax-us.png"group-title="Peliculas",Cinemax Latin America (720p)
+https://streaming.onnethn.com/CINEMAX/playlist.m3u8
+#EXTINF:-1 tvg-name="HBO 2 Latin America HD (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hbo-family-us.png"group-title="Peliculas",HBO 2 Latin America HD (1080p)
+http://45.171.64.30:6060/play/a00i/index.m3u8
+#EXTINF:-1 tvg-name="Runtime Espanol (720p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="Peliculas",Runtime Espanol (720p)
+https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
+#EXTINF:-1 tvg-name="Sony Movies Latin America (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/sony-movies-us.png"group-title="Peliculas",Sony Movies Latin America (1080p)
+https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
+#EXTINF:-1 tvg-name="Star Channel Latin America South"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/star-channel-ar.png"group-title="Peliculas",Star Channel Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
+#EXTINF:-1 tvg-name="De Pelicula Latin America (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/de-pelicula-mx.png"group-title="Peliculas",De Pelicula Latin America (1080p)
+http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
+#EXTINF:-1 tvg-name="Cine Premiere"tvg-id=""tvg-logo="https://i.imgur.com/PdhWTO6.png"group-title="Peliculas",Cine Premiere
+https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8
+#EXTINF:-1 tvg-name="Cine Premium (1080p)"tvg-id=""tvg-logo="https://i.imgur.com/tC3jGd4.png"group-title="Peliculas",Cine Premium (1080p)
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinepremium.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Cine Familiar (1080p)"tvg-id=""tvg-logo="https://i.imgur.com/ZgP2hE3.png"group-title="Peliculas",Cine Familiar (1080p)
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Cine terror"tvg-id=""tvg-logo="https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png"group-title="Peliculas",Cine terror
+https://jmp2.uk/plu-5d8d180092e97a5e107638d3.m3u8
+#EXTINF:-1 tvg-name="Studio Universal Latin America Brazil (720p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/universal-tv-uk.png"group-title="Peliculas",Studio Universal Latin America Brazil (720p)
+http://187.102.210.46/universo/index.m3u8
+#EXTINF:-1 tvg-name="Studio Universal Latin America Colombia (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/universal-tv-uk.png"group-title="Peliculas",Studio Universal Latin America Colombia (1080p)
+http://45.171.64.30:2000/play/a04o/index.m3u8
+#EXTINF:-1 tvg-name="Studio Universal Latin America South"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/universal-tv-uk.png"group-title="Peliculas",Studio Universal Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
+#EXTINF:-1 tvg-name="TCM Latin America (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tcm-us.png"group-title="Peliculas",TCM Latin America (1080p)
+http://181.78.14.26:4000/play/a04d/index.m3u8
+#EXTINF:-1 tvg-name="TCM Latin America Chile (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tcm-us.png"group-title="Peliculas",TCM Latin America Chile (1080p)
+https://streaming.onnethn.com/TCM_HD/playlist.m3u8
+#EXTINF:-1 tvg-name="TCM Latin America South (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tcm-us.png"group-title="Peliculas",TCM Latin America South (1080p)
+http://45.171.64.30:6060/play/a014/index.m3u8
+#EXTINF:-1 tvg-name="TNT Latin America (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tnt-us.png"group-title="Peliculas",TNT Latin America (1080p)
+http://45.171.64.30:6060/play/a03i/index.m3u8
+#EXTINF:-1 tvg-name="TNT Latin America Colombia (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tnt-us.png"group-title="Peliculas",TNT Latin America Colombia (1080p)
+http://181.78.211.244:8005/play/a09g/index.m3u8
+#EXTINF:-1 tvg-name="TNT Latin America Pacific (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tnt-us.png"group-title="Peliculas",TNT Latin America Pacific (1080p)
+https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
+#EXTINF:-1 tvg-name="Space HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/space-ar.png"group-title="Peliculas",Space HD
+http://181.78.79.131:8000/play/a0q2
+#EXTINF:-1 tvg-name="TNT Novelas HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tnt-us.png"group-title="Peliculas",TNT Novelas HD
+http://181.78.79.131:8000/play/a0na
+#EXTINF:-1 tvg-name="Cinecanal"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/cinecanal-mx.png"group-title="Peliculas",Cinecanal
+http://181.78.79.131:8000/play/a0pp
+#EXTINF:-1 tvg-name="Tlnovelas"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tlnovelas-mx.png"group-title="Peliculas",Tlnovelas
+http://181.78.79.131:8000/play/a0t6
+#EXTINF:-1 tvg-name="AXN"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/axn-es.png"group-title="Peliculas",AXN
+http://181.78.8.199:8000/play/a0am/index.m3u8
+#EXTINF:-1 tvg-name="AXN HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/axn-es.png"group-title="Peliculas",AXN HD
+http://181.78.79.131:8000/play/a0q0
+#EXTINF:-1 tvg-name="AXN Latin America (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/axn-es.png"group-title="Peliculas",AXN Latin America (1080p)
+http://138.121.15.230:9002/AXN/index.m3u8
+#EXTINF:-1 tvg-name="De Pelicula"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/de-pelicula-mx.png"group-title="Peliculas",De Pelicula
+http://181.78.79.131:8000/play/a0qb
+#EXTINF:-1 tvg-name="Pasiones HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tlnovelas-mx.png"group-title="Peliculas",Pasiones HD
+http://181.78.79.131:8000/play/a0qh
+#EXTINF:-1 tvg-name="Warner"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/warner-tv-es.png"group-title="Peliculas",Warner
+http://181.78.79.131:8000/play/a0sz
+#EXTINF:-1 tvg-name="Warner TV HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/warner-tv-es.png"group-title="Peliculas",Warner TV HD
+http://181.78.79.131:8000/play/a0pz
+#EXTINF:-1 tvg-name="UNIVERSAL CHANNEL HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/universal-tv-uk.png"group-title="Peliculas",UNIVERSAL CHANNEL HD
+http://181.78.79.131:8000/play/a0mw
+#EXTINF:-1 tvg-name="HBO Xtreme HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hbo-family-us.png"group-title="Peliculas",HBO Xtreme HD
+http://181.78.79.131:8000/play/a0qy
+#EXTINF:-1 tvg-name="FM PLUS RADIO"tvg-id=""tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/FM_Plus_Chile_Logo_%282025%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"group-title="RADIOS",FM PLUS CHILE
+https://conectapp.misradios.cl/radio/fmplus.mp3
+#EXTINF:-1 tvg-name="RTL (solo Chile)"tvg-id=""tvg-logo="https://us0-cdn.onlineradiobox.com/img/logo/2/3432.v7.png"group-title="RADIOS",RTL (solo Chile)
+https://radio.mediadev.cl/radio/8070/rtlcurico
+#EXTINF:-1 tvg-name="Radio Favorita"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/417_Radio_Favorita.png"group-title="RADIOS",Radio Favorita
+https://streamyes.alsolnet.com/radiofavoritatv/live/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="VLN(solo Chile)"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/427_Radio_Cooperativa.png"group-title="RADIOS",VLN(solo Chile)
+http://sonando.us.digitalproserver.com/vln_lo
+#EXTINF:-1 tvg-name="POP RADIO"tvg-id=""tvg-logo="https://us0-cdn.onlineradiobox.com/img/logo/8/63848.v3.png"group-title="RADIOS",POP RADIO
+https://zeus.miradio.pro/listen/popradio/stream
+#EXTINF:-1 tvg-name="NUEVA FM"tvg-id=""tvg-logo="https://cdn-profiles.tunein.com/s345149/images/logod.png"group-title="RADIOS",NUEVA FM
+https://sonicstream-puntual.grupozgh.cl/8196/stream
+#EXTINF:-1 tvg-name="Pudahuel TV"tvg-id="1754"tvg-logo="https://cdn.m3u.cl/logo/1754_Pudahuel_TV.png"group-title="RADIOS",Pudahuel TV ✪ | CL
+https://panel.tvstream.cl:1936/8000/8000/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="RADIO CORAZON"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/429_Pudahuel_FM.png"group-title="RADIOS",RADIO CORAZON
+https://playerservices.streamtheworld.com/api/livestream-redirect/CORAZONAAC.aac
+#EXTINF:-1 tvg-name="RADIO MANIA BRASIL"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/radio-mania-br.png"group-title="RADIOS",RADIO MANIA BRASIL
+https://s03.maxcast.com.br:8188/live
+#EXTINF:-1 tvg-name="Radio Agricultura"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/423_Radio_Agricultura.png"group-title="RADIOS",Radio Agricultura
+http://unlimited1-cl-isp.dps.live/921tv/921tv.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Radio Infinita"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/425_Radio_Infinita.png"group-title="RADIOS",Radio Infinita
+https://mdstrm.com/live-stream-playlist/63a066e54ed536087960b550.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Radio Romantica"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/428_Radio_Romantica.png"group-title="RADIOS",Radio Romantica
+https://mdstrm.com/live-stream-playlist/63a0674c1137d408b45d4821.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="PUDAHUEL"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/429_Pudahuel_FM.png"group-title="RADIOS",PUDAHUEL
+https://playerservices.streamtheworld.com/api/livestream-redirect/PUDAHUELAAC.aac
+#EXTINF:-1 tvg-name="Bio Bio TV"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/421_Bio_Bio_TV.png"group-title="RADIOS",Bio Bio TV
+https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="ADN"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/424_ADN.png"group-title="RADIOS",ADN
+https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="RADIO ACTIVA(solo Chile)"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/424_ADN.png"group-title="RADIOS",RADIO ACTIVA(solo Chile)
+http://playerservices.streamtheworld.com/api/livestream-redirect/ACTIVAAAC_SC
+#EXTINF:-1 tvg-name="EWTN (United States) Latin America (720p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/ewtn-uk.png"group-title="Religious",EWTN (United States) Latin America (720p)
+https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8
+#EXTINF:-1 tvg-name="EWTN Espana (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/ewtn-uk.png"group-title="Religious",EWTN Espana (1080p)
+https://1211313014.rsc.cdn77.org/1211313014/index.m3u8
+#EXTINF:-1 tvg-name="Vision Latina (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/latina-pe.png"group-title="Religious",Vision Latina (1080p)
+https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/64917431-2f51-0a46-d4d0-04d111b2393f/master.m3u8
+#EXTINF:-1 tvg-name="Sophia TV Espanol (720p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/ewtn-uk.png"group-title="Religious",Sophia TV Espanol (720p)
+https://bild-und-ton.stream/sophiatv-es/smil:sophia-tv-es.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="CGTN Spanish (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/china/cgtn-espanol-cn.png"group-title="ROKU",CGTN Spanish (1080p)
+https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8
+#EXTINF:-1 tvg-name="Vevo Latino (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-us.png"group-title="ROKU",Vevo Latino (1080p)
+https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Vevo Pop Spain (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-us.png"group-title="ROKU",Vevo Pop Spain (1080p)
+https://amg00056-amg00056c10-rakuten-es-3242.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Grjngo Spain (720p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="ROKU",Grjngo Spain (720p)
+https://amogo-networx-grjngopelculasdeloeste-1-es.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Ideas en 5 minutos (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="ROKU",Ideas en 5 minutos (1080p)
+https://soul-5mincraftspa-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Lone Star (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="ROKU",Lone Star (1080p)
+https://lonestar-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Mr. Bean Anime Spain (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="ROKU",Mr. Bean Anime Spain (1080p)
+https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
+#EXTINF:-1 tvg-name="MyTime movie network Spain (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="ROKU",MyTime movie network Spain (1080p)
+https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Nature Time (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/love-nature-ca.png"group-title="ROKU",Nature Time (1080p)
+https://amg00090-amgnaturetimeemea-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Travelxp Spain (720p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/discovery-channel-us.png"group-title="ROKU",Travelxp Spain (720p)
+https://travelxp-travelxp-5-eu.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Wonder (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="ROKU",Wonder (1080p)
+https://lds-wonder-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Crímenes Reales (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/investigation-discovery-us.png"group-title="ROKU",Crímenes Reales (1080p)
+https://amg01796-amg01796c13-rakuten-gb-6739.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="BBC Drama (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-uk.png"group-title="ROKU",BBC Drama (1080p)
+https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Beyblade en Español (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="ROKU",Beyblade en Español (1080p)
+https://amg01796-amg01796c8-rakuten-es-5333.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="TOP Barça Spain (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/barca-tv-es.png"group-title="ROKU",TOP Barça Spain (1080p)
+https://amg17560-fcb-amg17560c2-rakuten-es-4889.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="The Walking Dead en Espanol (720p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/amc-us.png"group-title="Series",The Walking Dead en Espanol (720p)
+https://jmp2.uk/plu-5e82bb378601b80007b4bd78.m3u8
+#EXTINF:-1 tvg-name="CSI en espanol"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="Series",CSI en espanol
+https://jmp2.uk/plu-604928d54a4f730007ff76bc.m3u8
+#EXTINF:-1 tvg-name="AMC Series Latin America (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/amc-us.png"group-title="Series",AMC Series Latin America (1080p)
+http://45.171.64.30:6060/play/a005/index.m3u8
+#EXTINF:-1 tvg-name="Latina Clasicos (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/latina-pe.png"group-title="Series",Latina Clasicos (1080p)
+http://45.171.108.253:8888/LATINA/index.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Series Latinas"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="Series",Pluto TV Series Latinas
+https://jmp2.uk/plu-5dd837642c6e9300098ad484.m3u8
+#EXTINF:-1 tvg-name="Tlnovelas Latin America (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tlnovelas-mx.png"group-title="Series",Tlnovelas Latin America (1080p)
+http://138.121.15.230:9002/TELENOVELAS/index.m3u8
+#EXTINF:-1 tvg-name="USA Network Latin America (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/usa-us.png"group-title="Series",USA Network Latin America (1080p)
+http://138.121.15.230:9002/USA/index.m3u8
