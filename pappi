@@ -405,7 +405,7 @@ https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 https://jmp2.uk/plu-5ee92e72fb286e0007285fec.m3u8
 #EXTINF:-1 tvg-name="Yu-Gi-Oh! en espanol (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="Kids",Yu-Gi-Oh! en espanol (1080p)
 https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8
-#EXTINF:-1 tvg-name="Universal TV Latin America Colombia (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/universal-tv-uk.png"group-title="Movies",Universal TV Latin America Colombia (1080p)
+#EXTINF:-1 tvg-name="Universal TV Latin America Colombia (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/universal-tv-uk.png"group-title="Peliculas",Universal TV Latin America Colombia (1080p)
 http://38.134.250.110:8000/play/a006/index.m3u8
 #EXTINF:-1 tvg-name="MTV Flow Latino (720p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-us.png"group-title="MUSICA",MTV Flow Latino (720p)
 https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8
@@ -555,7 +555,7 @@ https://radio.mediadev.cl/radio/8070/rtlcurico
 https://streamyes.alsolnet.com/radiofavoritatv/live/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-name="VLN(solo Chile)"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/427_Radio_Cooperativa.png"group-title="RADIOS",VLN(solo Chile)
 http://sonando.us.digitalproserver.com/vln_lo
-#EXTINF:-1 tvg-name="POP RADIO"tvg-id=""tvg-logo="https://us0-cdn.onlineradiobox.com/img/logo/8/63848.v3.png"group-title="RADIOS",POP RADIO
+#EXTINF:-1 tvg-name="POP RADIO"tvg-id=""https://www.popradio.cl/wp-content/uploads/2025/05/logo-radio.png"group-title="RADIOS",POP RADIO
 https://zeus.miradio.pro/listen/popradio/stream
 #EXTINF:-1 tvg-name="NUEVA FM"tvg-id=""tvg-logo="https://cdn-profiles.tunein.com/s345149/images/logod.png"group-title="RADIOS",NUEVA FM
 https://sonicstream-puntual.grupozgh.cl/8196/stream
@@ -587,13 +587,13 @@ https://1211313014.rsc.cdn77.org/1211313014/index.m3u8
 https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/64917431-2f51-0a46-d4d0-04d111b2393f/master.m3u8
 #EXTINF:-1 tvg-name="Sophia TV Espanol (720p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/ewtn-uk.png"group-title="Religious",Sophia TV Espanol (720p)
 https://bild-und-ton.stream/sophiatv-es/smil:sophia-tv-es.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="CGTN Spanish (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/china/cgtn-espanol-cn.png"group-title="ROKU",CGTN Spanish (1080p)
+#EXTINF:-1 tvg-name="CGTN Spanish (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/china/cgtn-espanol-cn.png"group-title="NOTICIAS",CGTN Spanish (1080p)
 https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8
-#EXTINF:-1 tvg-name="Vevo Latino (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-us.png"group-title="ROKU",Vevo Latino (1080p)
+#EXTINF:-1 tvg-name="Vevo Latino (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-us.png"group-title="MUSICA",Vevo Latino (1080p)
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Vevo Pop Spain (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-us.png"group-title="ROKU",Vevo Pop Spain (1080p)
+#EXTINF:-1 tvg-name="Vevo Pop Spain (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-us.png"group-title="MUSICA",Vevo Pop Spain (1080p)
 https://amg00056-amg00056c10-rakuten-es-3242.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Grjngo Spain (720p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="ROKU",Grjngo Spain (720p)
+#EXTINF:-1 tvg-name="Grjngo Spain (720p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="MUSICA",Grjngo Spain (720p)
 https://amogo-networx-grjngopelculasdeloeste-1-es.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Ideas en 5 minutos (1080p)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pluto-tv-us.png"group-title="ROKU",Ideas en 5 minutos (1080p)
 https://soul-5mincraftspa-rakuten.amagi.tv/playlist.m3u8
