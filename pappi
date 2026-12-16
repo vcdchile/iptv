@@ -549,6 +549,8 @@ http://181.78.79.131:8000/play/a0mw
 http://181.78.79.131:8000/play/a0qy
 #EXTINF:-1 tvg-name="FM PLUS RADIO"tvg-id=""tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/FM_Plus_Chile_Logo_%282025%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"group-title="RADIOS",FM PLUS CHILE
 https://conectapp.misradios.cl/radio/fmplus.mp3
+#EXTINF:-1 tvg-name="FM PLUS RADIO"tvg-id=""tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/FM_Plus_Chile_Logo_%282025%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"group-title="RADIOS",FM PLUS CHILE
+https://v2.tustreaming.cl/fmplus/index.m3u8
 #EXTINF:-1 tvg-name="RTL (solo Chile)"tvg-id=""tvg-logo="https://us0-cdn.onlineradiobox.com/img/logo/2/3432.v7.png"group-title="RADIOS",RTL (solo Chile)
 https://radio.mediadev.cl/radio/8070/rtlcurico
 #EXTINF:-1 tvg-name="Radio Favorita"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/417_Radio_Favorita.png"group-title="RADIOS",Radio Favorita
