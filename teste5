@@ -26,7 +26,7 @@ https://27403.live.streamtheworld.com/CORAZON_SC
 https://zeus.miradio.pro/listen/popradio/stream
 #EXTINF:-1 tvg-name="NUEVA FM" tvg-id="NuevaFM.cl" tvg-logo="https://cdn-profiles.tunein.com/s345149/images/logod.png" group-title="RADIOS",NUEVA FM
 https://sonicstream-puntual.grupozgh.cl/8196/stream
-#EXTINF:-1 tvg-name="Carnaval 104.7" tvg-id="Carnaval.cl" tvg-logo="https://www.radiocarnaval.cl/wp-content/uploads/2020/07/logo-carnaval.png" group-title="RADIOS",Carnaval 104.7
+#EXTINF:-1 tvg-name="Carnaval 104.7" tvg-id="Carnaval.cl" tvg-logo="https://cdn-profiles.tunein.com/s345149/images/logod.png" group-title="RADIOS",Carnaval 104.7
 http://sonando.us.digitalproserver.com/carnaval_curico.aac
 #EXTINF:-1 tvg-name="VLN Radio 105.7" tvg-id="VLNRadio.cl" tvg-logo="https://www.vlnradio.cl/wp-content/uploads/2021/03/logo-vln.png" group-title="RADIOS",VLN Radio 105.7
 https://sonando-us.digitalproserver.com/vln_lo
