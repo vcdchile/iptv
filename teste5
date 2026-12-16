@@ -31,3 +31,7 @@ https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5
 https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-name="RADIO ACTIVA(solo Chile)"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/424_ADN.png"group-title="RADIOS",RADIO ACTIVA(solo Chile)
 http://playerservices.streamtheworld.com/api/livestream-redirect/ACTIVAAAC_SC
+
+
+
+#EXTSPONSOR: Nombre Empresa|https://raw.githubusercontent.com/vcdchile/iptv/refs/heads/main/dire.jpg|https://direactiva.cl
