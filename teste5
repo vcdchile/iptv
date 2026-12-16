@@ -1,37 +1,42 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="FM PLUS RADIO"tvg-id=""tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/FM_Plus_Chile_Logo_%282025%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"group-title="RADIOS",FM PLUS CHILE
-https://conectapp.misradios.cl/radio/fmplus.mp3
-#EXTINF:-1 tvg-name="RTL (solo Chile)"tvg-id=""tvg-logo="https://us0-cdn.onlineradiobox.com/img/logo/2/3432.v7.png"group-title="RADIOS",RTL (solo Chile)
+#EXTINF:-1 tvg-name="VLN Radio TV 105.7"tvg-id="VLNRadioTV.cl"tvg-logo="https://www.vlnradio.cl/wp-content/uploads/2021/03/logo-vln.png"group-title="VIDEO RADIO",VLN Radio TV 105.7
+https://sonando-us.digitalproserver.com/vln_lo
+#EXTINF:-1 tvg-name="Montina 88.3"tvg-id="Montina.cl"tvg-logo="https://www.radiomontina.cl/wp-content/uploads/2021/08/logo-montina.png"group-title="RADIOS",Montina 88.3
+https://play.tustreaming.cl/player.php?id=radiomontina
+#EXTINF:-1 tvg-name="Inolvidable 89.1"tvg-id="Inolvidable.cl"tvg-logo="https://www.radioinolvidablefm.cl/wp-content/uploads/2021/05/logo-inolvidable.png"group-title="RADIOS",Inolvidable 89.1
+https://hallstreaming.com/listen/inolvidable_online/stream
+#EXTINF:-1 tvg-name="Favorita 89.9"tvg-id="Favorita.cl"tvg-logo="https://radiofavorita.cl/wp-content/uploads/2023/05/cropped-logo-favorita.png"group-title="RADIOS",Favorita 89.9
+https://zeus.miradio.pro/hls/favorita/aac_hifi.m3u8
+#EXTINF:-1 tvg-name="Carolina 102.3"tvg-id="Carolina.cl"tvg-logo="https://www.carolina.cl/wp-content/uploads/2021/03/logo-carolina.png"group-title="RADIOS",Carolina 102.3
+https://unlimited11-cl.dps.live/carolina/aac/icecast.audio
+#EXTINF:-1 tvg-name="Condell 92.7"tvg-id="Condell.cl"tvg-logo="https://www.radiocondell.cl/images/logo.png"group-title="RADIOS",Condell 92.7
+https://zeus.miradio.pro/radio/8090/stream
+#EXTINF:-1 tvg-name="Estación 1 93.3"tvg-id="Estacion1.cl"tvg-logo="https://www.radioestacion1.cl/wp-content/uploads/2022/04/logo-estacion1.png"group-title="RADIOS",Estación 1 93.3
+https://sonic.portalfoxmix.cl/8218/stream
+#EXTINF:-1 tvg-name="Tropical Latina 95.5"tvg-id="TropicalLatina.cl"tvg-logo="https://www.radiortl.cl/wp-content/uploads/2021/09/logo-rtl.png"group-title="RADIOS",Tropical Latina 95.5
 https://radio.mediadev.cl/radio/8070/rtlcurico
-#EXTINF:-1 tvg-name="Radio Favorita"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/417_Radio_Favorita.png"group-title="RADIOS",Radio Favorita
-https://streamyes.alsolnet.com/radiofavoritatv/live/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-name="VLN(solo Chile)"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/427_Radio_Cooperativa.png"group-title="RADIOS",VLN(solo Chile)
-http://sonando.us.digitalproserver.com/vln_lo
-#EXTINF:-1 tvg-name="POP RADIO"tvg-id=""tvg-logo="https://us0-cdn.onlineradiobox.com/img/logo/8/63848.v3.png"group-title="RADIOS",POP RADIO
+#EXTINF:-1 tvg-name="FM Dos 96.7"tvg-id="FMDos.cl"tvg-logo="https://www.fmdos.cl/wp-content/uploads/2021/03/logo-fmdos.png"group-title="RADIOS",FM Dos 96.7
+https://24273.live.streamtheworld.com/FMDOS_SC
+#EXTINF:-1 tvg-name="Pudahuel 97.7"tvg-id="Pudahuel.cl"tvg-logo="https://www.pudahuel.cl/wp-content/uploads/2021/03/logo-pudahuel.png"group-title="RADIOS",Pudahuel 97.7
+https://26593.live.streamtheworld.com/PUDAHUEL_SC
+#EXTINF:-1 tvg-name="ADN Radio 98.7"tvg-id="ADN.cl"tvg-logo="https://www.adnradio.cl/wp-content/uploads/2021/03/logo-adn.png"group-title="RADIOS",ADN Radio 98.7
+https://24483.live.streamtheworld.com/ADNAAC_SC
+#EXTINF:-1 tvg-name="Corazón 99.3"tvg-id="Corazon.cl"tvg-logo="https://www.corazon.cl/wp-content/uploads/2021/03/logo-corazon.png"group-title="RADIOS",Corazón 99.3
+https://27403.live.streamtheworld.com/CORAZON_SC
+#EXTINF:-1 tvg-name="POP RADIO"tvg-id="POP RADIO"tvg-logo="https://www.romantica.cl/wp-content/uploads/2021/03/logo-romantica.png"group-title="RADIOS",POP RADIO
 https://zeus.miradio.pro/listen/popradio/stream
 #EXTINF:-1 tvg-name="NUEVA FM"tvg-id=""tvg-logo="https://cdn-profiles.tunein.com/s345149/images/logod.png"group-title="RADIOS",NUEVA FM
 https://sonicstream-puntual.grupozgh.cl/8196/stream
-#EXTINF:-1 tvg-name="Pudahuel TV"tvg-id="1754"tvg-logo="https://cdn.m3u.cl/logo/1754_Pudahuel_TV.png"group-title="RADIOS",Pudahuel TV ✪ | CL
-https://panel.tvstream.cl:1936/8000/8000/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-name="RADIO CORAZON"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/429_Pudahuel_FM.png"group-title="RADIOS",RADIO CORAZON
-https://playerservices.streamtheworld.com/api/livestream-redirect/CORAZONAAC.aac
-#EXTINF:-1 tvg-name="RADIO MANIA BRASIL"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/radio-mania-br.png"group-title="RADIOS",RADIO MANIA BRASIL
-https://s03.maxcast.com.br:8188/live
-#EXTINF:-1 tvg-name="Radio Agricultura"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/423_Radio_Agricultura.png"group-title="RADIOS",Radio Agricultura
-http://unlimited1-cl-isp.dps.live/921tv/921tv.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-name="Radio Infinita"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/425_Radio_Infinita.png"group-title="RADIOS",Radio Infinita
-https://mdstrm.com/live-stream-playlist/63a066e54ed536087960b550.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-name="Radio Romantica"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/428_Radio_Romantica.png"group-title="RADIOS",Radio Romantica
-https://mdstrm.com/live-stream-playlist/63a0674c1137d408b45d4821.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-name="PUDAHUEL"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/429_Pudahuel_FM.png"group-title="RADIOS",PUDAHUEL
-https://playerservices.streamtheworld.com/api/livestream-redirect/PUDAHUELAAC.aac
-#EXTINF:-1 tvg-name="Bio Bio TV"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/421_Bio_Bio_TV.png"group-title="RADIOS",Bio Bio TV
-https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-name="ADN"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/424_ADN.png"group-title="RADIOS",ADN
-https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-name="RADIO ACTIVA(solo Chile)"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/424_ADN.png"group-title="RADIOS",RADIO ACTIVA(solo Chile)
-http://playerservices.streamtheworld.com/api/livestream-redirect/ACTIVAAAC_SC
+#EXTINF:-1 tvg-name="Carnaval 104.7"tvg-id="Carnaval.cl"tvg-logo="https://www.radiocarnaval.cl/wp-content/uploads/2020/07/logo-carnaval.png"group-title="RADIOS",Carnaval 104.7
+http://sonando.us.digitalproserver.com/carnaval_curico.aac
+#EXTINF:-1 tvg-name="VLN Radio 105.7"tvg-id="VLNRadio.cl"tvg-logo="https://www.vlnradio.cl/wp-content/uploads/2021/03/logo-vln.png"group-title="RADIOS",VLN Radio 105.7
+https://sonando-us.digitalproserver.com/vln_lo
+#EXTINF:-1 tvg-name="Alfaomega 106.5"tvg-id="Alfaomega.cl"tvg-logo="https://www.radioalfaomega.cl/wp-content/uploads/2021/04/logo-alfaomega.png"group-title="RADIOS",Alfaomega 106.5
+https://radio-r-5.relay.goword.su/c/jvQfMXIgCKY1jqcSkt7fcw
+#EXTINF:-1 tvg-name="FM PLUS RADIO"tvg-id=""tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/FM_Plus_Chile_Logo_%282025%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"group-title="RADIOS",FM PLUS CHILE
+https://conectapp.misradios.cl/radio/fmplus.mp3
+#EXTINF:-1 tvg-name=""tvg-id=""tvg-logo=""group-title="",
+
+#EXTINF:-1 tvg-name=""tvg-id=""tvg-logo=""group-title="",
 
 
-
-#EXTSPONSOR: Nombre Empresa|https://raw.githubusercontent.com/vcdchile/iptv/refs/heads/main/dire.jpg|https://direactiva.cl
