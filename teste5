@@ -17,7 +17,7 @@ https://sonic.portalfoxmix.cl/8218/stream
 https://radio.mediadev.cl/radio/8070/rtlcurico
 #EXTINF:-1 tvg-name="FM Dos 96.7" tvg-id="FMDos.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/327/radio-fm2.de2001c8.png" group-title="RADIOS",FM Dos 96.7
 https://24273.live.streamtheworld.com/FMDOS_SC
-#EXTINF:-1 tvg-name="Pudahuel 97.7" tvg-id="Pudahuel.cl" tvg-logo="https://www.pudahuel.cl/wp-content/uploads/2021/03/logo-pudahuel.png" group-title="RADIOS",Pudahuel 97.7
+#EXTINF:-1 tvg-name="Pudahuel 97.7" tvg-id="Pudahuel.cl" tvg-logo="https://radios-online.cl/storage/radios/2092/61877/conversions/8dP8keM2piAgMXA0fkiwCKf6LFtTEs-metacHVkYWh1ZWxfZm0ucG5n--md.webp" group-title="RADIOS",Pudahuel 97.7
 https://26593.live.streamtheworld.com/PUDAHUEL_SC
 #EXTINF:-1 tvg-name="ADN Radio 98.7" tvg-id="ADN.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/298/adn.40bce09f.jpg" group-title="RADIOS",ADN Radio 98.7
 https://24483.live.streamtheworld.com/ADNAAC_SC
@@ -38,6 +38,6 @@ https://conectapp.misradios.cl/radio/fmplus.mp3
 #EXTINF:-1 tvg-name="90 mix" tvg-id="90 mix" tvg-logo="https://cdn.instant.audio/images/logos/emisoras-com-mx/90s-dance-by-mix.png" group-title="RADIOS",90 mix
 https://18543.live.streamtheworld.com/ACIR11_S01_SC
 #EXTINF:-1 tvg-name="9club 80" tvg-id="club 80" tvg-logo="https://radios-online.cl/storage/radios/25675/72102/conversions/KxxQoPKbyU4xc9hvQTuugeWTQaJgHa-metabGF0aW5vX2hpdHMucG5n--lg.webp" group-title="RADIOS",club 80
-https://stream.radioclub80.cl:8012/espanol80.acc
+https://stream.radioclub80.cl:8012/live.mp3
 #EXTINF:-1 tvg-name="pop latino" tvg-id="pop latino" tvg-logo="https://static-media.streema.com/media/cache/7b/5e/7b5e0c5c2bed2eef8a222e08a607331c.jpg" group-title="RADIOS",pop latino
 https://stream.zeno.fm/r2w78rxz3ueuv
