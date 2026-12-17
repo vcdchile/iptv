@@ -2,37 +2,41 @@
 #EXTSPONSOR: DIREACTIVA|https://raw.githubusercontent.com/vcdchile/iptv/refs/heads/main/dire.jpg|https://direactiva.cl
 #EXTINF:-1 tvg-name="Montina 88.3" tvg-id="Montina.cl" tvg-logo="https://www.radiomontina.cl/wp-content/uploads/2021/08/logo-montina.png" group-title="RADIOS",Montina 88.3
 https://audio5.tustreaming.cl/8040/stream
-#EXTINF:-1 tvg-name="Inolvidable 89.1" tvg-id="Inolvidable.cl" tvg-logo="https://www.radioinolvidablefm.cl/wp-content/uploads/2021/05/logo-inolvidable.png" group-title="RADIOS",Inolvidable 89.1
+#EXTINF:-1 tvg-name="Inolvidable 89.1" tvg-id="Inolvidable.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/692/inolvidable-fm.7dd599d5.jpg" group-title="RADIOS",Inolvidable 89.1
 https://hallstreaming.com/listen/inolvidable_online/stream
-#EXTINF:-1 tvg-name="Favorita 89.9" tvg-id="Favorita.cl" tvg-logo="https://radiofavorita.cl/wp-content/uploads/2023/05/cropped-logo-favorita.png" group-title="RADIOS",Favorita 89.9
+#EXTINF:-1 tvg-name="Favorita 89.9" tvg-id="Favorita.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/685/radio-favorita-fm.c001db1a.png" group-title="RADIOS",Favorita 89.9
 https://zeus.miradio.pro/hls/favorita/aac_hifi.m3u8
-#EXTINF:-1 tvg-name="Carolina 102.3" tvg-id="Carolina.cl" tvg-logo="https://www.carolina.cl/wp-content/uploads/2021/03/logo-carolina.png" group-title="RADIOS",Carolina 102.3
+#EXTINF:-1 tvg-name="Carolina 91.5" tvg-id="Carolina.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/350/radio-carolina.ad797d7b.jpg" group-title="RADIOS",Carolina 91.5
 https://mdstrm.com/audio/637f68ddce4b1208597d8a86/icecast.audio
-#EXTINF:-1 tvg-name="Condell 92.7" tvg-id="Condell.cl" tvg-logo="https://www.radiocondell.cl/images/logo.png" group-title="RADIOS",Condell 92.7
+#EXTINF:-1 tvg-name="Condell 92.7" tvg-id="Condell.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/453/radio-condell-927-fm.9c3f24fb.png" group-title="RADIOS",Condell 92.7
 https://zeus.miradio.pro/radio/8090/stream
 #EXTINF:-1 tvg-name="Estación 1 93.3" tvg-id="Estacion1.cl" tvg-logo="https://www.radioestacion1.cl/wp-content/uploads/2022/04/logo-estacion1.png" group-title="RADIOS",Estación 1 93.3
 https://sonic.portalfoxmix.cl/8218/stream
-#EXTINF:-1 tvg-name="Tropical Latina 95.5" tvg-id="TropicalLatina.cl" tvg-logo="https://www.radiortl.cl/wp-content/uploads/2021/09/logo-rtl.png" group-title="RADIOS",Tropical Latina 95.5
+#EXTINF:-1 tvg-name="Tropical Latina 95.5" tvg-id="TropicalLatina.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/643/radio-rtl.02aba817.png" group-title="RADIOS",Tropical Latina 95.5
 https://radio.mediadev.cl/radio/8070/rtlcurico
-#EXTINF:-1 tvg-name="FM Dos 96.7" tvg-id="FMDos.cl" tvg-logo="https://www.fmdos.cl/wp-content/uploads/2021/03/logo-fmdos.png" group-title="RADIOS",FM Dos 96.7
+#EXTINF:-1 tvg-name="FM Dos 96.7" tvg-id="FMDos.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/327/radio-fm2.de2001c8.png" group-title="RADIOS",FM Dos 96.7
 https://24273.live.streamtheworld.com/FMDOS_SC
 #EXTINF:-1 tvg-name="Pudahuel 97.7" tvg-id="Pudahuel.cl" tvg-logo="https://www.pudahuel.cl/wp-content/uploads/2021/03/logo-pudahuel.png" group-title="RADIOS",Pudahuel 97.7
 https://26593.live.streamtheworld.com/PUDAHUEL_SC
-#EXTINF:-1 tvg-name="ADN Radio 98.7" tvg-id="ADN.cl" tvg-logo="https://www.adnradio.cl/wp-content/uploads/2021/03/logo-adn.png" group-title="RADIOS",ADN Radio 98.7
+#EXTINF:-1 tvg-name="ADN Radio 98.7" tvg-id="ADN.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/298/adn.40bce09f.jpg" group-title="RADIOS",ADN Radio 98.7
 https://24483.live.streamtheworld.com/ADNAAC_SC
-#EXTINF:-1 tvg-name="Corazón 99.3" tvg-id="Corazon.cl" tvg-logo="https://www.corazon.cl/wp-content/uploads/2021/03/logo-corazon.png" group-title="RADIOS",Corazón 99.3
-https://27403.live.streamtheworld.com/CORAZON_SC
+#EXTINF:-1 tvg-name="Corazón 99.3" tvg-id="Corazon.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/471/radio-corazon-fm.e9f4d53d.jpg" group-title="RADIOS",Corazón 99.3
+https://27593.live.streamtheworld.com/CORAZON_SC
 #EXTINF:-1 tvg-name="POP RADIO" tvg-id="PopRadio.cl" tvg-logo="https://www.popradio.cl/wp-content/uploads/2025/05/logo-radio.png" group-title="RADIOS",POP RADIO
 https://zeus.miradio.pro/listen/popradio/stream
 #EXTINF:-1 tvg-name="NUEVA FM" tvg-id="NuevaFM.cl" tvg-logo="https://cdn-profiles.tunein.com/s345149/images/logod.png" group-title="RADIOS",NUEVA FM
 https://sonicstream-puntual.grupozgh.cl/8196/stream
-#EXTINF:-1 tvg-name="Carnaval 104.7" tvg-id="Carnaval.cl" tvg-logo="https://cdn-profiles.tunein.com/s345149/images/logod.png" group-title="RADIOS",Carnaval 104.7
+#EXTINF:-1 tvg-name="Carnaval 104.7" tvg-id="Carnaval.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/zztytsbjncr4.png" group-title="RADIOS",Carnaval 104.7
 http://sonando.us.digitalproserver.com/carnaval_curico.aac
-#EXTINF:-1 tvg-name="VLN Radio 105.7" tvg-id="VLNRadio.cl" tvg-logo="https://www.vlnradio.cl/wp-content/uploads/2021/03/logo-vln.png" group-title="RADIOS",VLN Radio 105.7
+#EXTINF:-1 tvg-name="VLN Radio 105.7" tvg-id="VLNRadio.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/384/vln-radio-1057-fm.addf7a5b.jpg" group-title="RADIOS",VLN Radio 105.7
 https://sonando-us.digitalproserver.com/vln_lo
 #EXTINF:-1 tvg-name="Alfaomega 106.5" tvg-id="Alfaomega.cl" tvg-logo="https://www.radioalfaomega.cl/wp-content/uploads/2021/04/logo-alfaomega.png" group-title="RADIOS",Alfaomega 106.5
 https://radio-r-5.relay.goword.su/c/jvQfMXIgCKY1jqcSkt7fcw
 #EXTINF:-1 tvg-name="FM PLUS RADIO" tvg-id="FMPlus.cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/FM_Plus_Chile_Logo_%282025%29.png" group-title="RADIOS",FM PLUS CHILE
 https://conectapp.misradios.cl/radio/fmplus.mp3
-
-
+#EXTINF:-1 tvg-name="90 mix" tvg-id="90 mix" tvg-logo="https://cdn.instant.audio/images/logos/emisoras-com-mx/90s-dance-by-mix.png" group-title="RADIOS",90 mix
+https://18543.live.streamtheworld.com/ACIR11_S01_SC
+#EXTINF:-1 tvg-name="9club 80" tvg-id="club 80" tvg-logo="https://radios-online.cl/storage/radios/25675/72102/conversions/KxxQoPKbyU4xc9hvQTuugeWTQaJgHa-metabGF0aW5vX2hpdHMucG5n--lg.webp" group-title="RADIOS",club 80
+https://stream.radioclub80.cl:8012/espanol80.acc
+#EXTINF:-1 tvg-name="pop latino" tvg-id="pop latino" tvg-logo="https://static-media.streema.com/media/cache/7b/5e/7b5e0c5c2bed2eef8a222e08a607331c.jpg" group-title="RADIOS",pop latino
+https://stream.zeno.fm/r2w78rxz3ueuv
