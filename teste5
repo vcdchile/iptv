@@ -73,8 +73,8 @@ https://s2.yesstreaming.net:17042/stream
 https://live.hunter.fm/pagode_normal
 #EXTINF:-1 tvg-name="PAGODE 90" tvg-id="PAGODE 90" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/361/pagode-fm.cce564dd.png" group-title="RADIOS",PAGODE 90
 https://s03.svrdedicado.org:7732/stream
-#EXTINF:-1 tvg-name="RADIO MANIA BRASIL"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/radio-mania-br.png"group-title="RADIOS",RADIO MANIA BRASIL
-https://s03.maxcast.com.br:8188/live
+#EXTINF:-1 tvg-name="RADIO MANIA BRASIL"tvg-id=""tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/354/radio-mania.d24af904.png"group-title="RADIOS",RADIO MANIA BRASIL
+https://servidor40-5.brlogic.com:8138/live
 
 
 #EXTINF:-1 tvg-name="Radio Infinita"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/425_Radio_Infinita.png"group-title="RADIOS",Radio Infinita
