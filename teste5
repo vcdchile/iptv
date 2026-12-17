@@ -11,8 +11,8 @@ https://zeus.miradio.pro/hls/favorita/aac_hifi.m3u8
 https://mdstrm.com/audio/637f68ddce4b1208597d8a86/icecast.audio
 #EXTINF:-1 tvg-name="Condell 92.7" tvg-id="Condell.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/453/radio-condell-927-fm.9c3f24fb.png" group-title="RADIOS",Condell 92.7
 https://zeus.miradio.pro/radio/8090/stream
-#EXTINF:-1 tvg-name="Estación 1 93.3" tvg-id="Estacion1.cl" tvg-logo="https://api.radios-chilenas.cl/img/webp/128/k3je4y6nv?v=1" group-title="RADIOS",Estación 1 93.3
-https://sonic.portalfoxmix.cl/8218/stream
+#EXTINF:-1 tvg-name="Paloma" tvg-id="Paloma" tvg-logo="https://api.radios-chilenas.cl/img/webp/128/k3je4y6nv?v=1" group-title="RADIOS",Paloma
+https://audio3.tustreaming.cl/7320/stream
 #EXTINF:-1 tvg-name="Tropical Latina 95.5" tvg-id="TropicalLatina.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/643/radio-rtl.02aba817.png" group-title="RADIOS",Tropical Latina 95.5
 https://radio.mediadev.cl/radio/8070/rtlcurico
 #EXTINF:-1 tvg-name="FM Dos 96.7" tvg-id="FMDos.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/327/radio-fm2.de2001c8.png" group-title="RADIOS",FM Dos 96.7
@@ -40,4 +40,76 @@ https://18543.live.streamtheworld.com/ACIR11_S01_SC
 #EXTINF:-1 tvg-name="9club 80" tvg-id="club 80" tvg-logo="https://radios-online.cl/storage/radios/25675/72102/conversions/KxxQoPKbyU4xc9hvQTuugeWTQaJgHa-metabGF0aW5vX2hpdHMucG5n--lg.webp" group-title="RADIOS",club 80
 https://stream.radioclub80.cl:8012/live.mp3
 #EXTINF:-1 tvg-name="pop latino" tvg-id="pop latino" tvg-logo="https://static-media.streema.com/media/cache/7b/5e/7b5e0c5c2bed2eef8a222e08a607331c.jpg" group-title="RADIOS",pop latino
+https://stream.zeno.fm/r2w78rxz3ueuv" group-title="RADIOS",Estación 1 93.3
+https://sonic.portalfoxmix.cl/8218/stream
+#EXTINF:-1 tvg-name="Tropical Latina 95.5" tvg-id="TropicalLatina.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/643/radio-rtl.02aba817.png" group-title="RADIOS",Tropical Latina 95.5
+https://radio.mediadev.cl/radio/8070/rtlcurico
+#EXTINF:-1 tvg-name="FM Dos 96.7" tvg-id="FMDos.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/327/radio-fm2.de2001c8.png" group-title="RADIOS",FM Dos 96.7
+https://24273.live.streamtheworld.com/FMDOS_SC
+#EXTINF:-1 tvg-name="Pudahuel 97.7" tvg-id="Pudahuel.cl" tvg-logo="https://radios-online.cl/storage/radios/2092/61877/conversions/8dP8keM2piAgMXA0fkiwCKf6LFtTEs-metacHVkYWh1ZWxfZm0ucG5n--md.webp" group-title="RADIOS",Pudahuel 97.7
+https://26593.live.streamtheworld.com/PUDAHUEL_SC
+#EXTINF:-1 tvg-name="ADN Radio 98.7" tvg-id="ADN.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/298/adn.40bce09f.jpg" group-title="RADIOS",ADN Radio 98.7
+https://24483.live.streamtheworld.com/ADNAAC_SC
+#EXTINF:-1 tvg-name="Corazón 99.3" tvg-id="Corazon.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/471/radio-corazon-fm.e9f4d53d.jpg" group-title="RADIOS",Corazón 99.3
+https://27593.live.streamtheworld.com/CORAZON_SC
+#EXTINF:-1 tvg-name="POP RADIO" tvg-id="PopRadio.cl" tvg-logo="https://www.popradio.cl/wp-content/uploads/2025/05/logo-radio.png" group-title="RADIOS",POP RADIO
+https://zeus.miradio.pro/listen/popradio/stream
+#EXTINF:-1 tvg-name="NUEVA FM" tvg-id="NuevaFM.cl" tvg-logo="https://cdn-profiles.tunein.com/s345149/images/logod.png" group-title="RADIOS",NUEVA FM
+https://sonicstream-puntual.grupozgh.cl/8196/stream
+#EXTINF:-1 tvg-name="Carnaval 104.7" tvg-id="Carnaval.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/zztytsbjncr4.png" group-title="RADIOS",Carnaval 104.7
+http://sonando.us.digitalproserver.com/carnaval_curico.aac
+#EXTINF:-1 tvg-name="VLN Radio 105.7" tvg-id="VLNRadio.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/384/vln-radio-1057-fm.addf7a5b.jpg" group-title="RADIOS",VLN Radio 105.7
+https://sonando-us.digitalproserver.com/vln_lo
+#EXTINF:-1 tvg-name="Alfaomega 106.5" tvg-id="Alfaomega.cl" tvg-logo="https://radios-online.cl/storage/radios/4994/6729/conversions/uzchvduk5DVRdP9xFpk46f0BaGig1p-metaMjkyLnBuZw==--lg.webp" group-title="RADIOS",Alfaomega 106.5
+https://radio-r-5.relay.goword.su/c/jvQfMXIgCKY1jqcSkt7fcw
+#EXTINF:-1 tvg-name="FM PLUS RADIO" tvg-id="FMPlus.cl" tvg-logo="https://cdn.instant.audio/images/logos/emisora-cl/plus-fm-antofagasta.png" group-title="RADIOS",FM PLUS CHILE
+https://conectapp.misradios.cl/radio/fmplus.mp3
+#EXTINF:-1 tvg-name="90 mix" tvg-id="90 mix" tvg-logo="https://cdn.instant.audio/images/logos/emisoras-com-mx/90s-dance-by-mix.png" group-title="RADIOS",90 mix
+https://18543.live.streamtheworld.com/ACIR11_S01_SC
+#EXTINF:-1 tvg-name="9club 80" tvg-id="club 80" tvg-logo="https://radios-online.cl/storage/radios/25675/72102/conversions/KxxQoPKbyU4xc9hvQTuugeWTQaJgHa-metabGF0aW5vX2hpdHMucG5n--lg.webp" group-title="RADIOS",club 80
+https://stream.radioclub80.cl:8012/espanol80.acc
+#EXTINF:-1 tvg-name="pop latino" tvg-id="pop latino" tvg-logo="https://static-media.streema.com/media/cache/7b/5e/7b5e0c5c2bed2eef8a222e08a607331c.jpg" group-title="RADIOS",pop latino
 https://stream.zeno.fm/r2w78rxz3ueuv
+
+
+#EXTINF:-1 tvg-name="90s" tvg-id="90s" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/a9a7sa34nvbw.png" group-title="RADIOS",90s
+https://regiocast.streamabc.net/regc-90s90seurodance7558633-mp3-192-3419489?aw_0_1st.playerid=90s90s_web&aw_0_1st.skey=1685012084&aw_0_req.userConsentV2=CPsUnIAPsUnI&cb=876713474&mode=preroll&sABC=646s3r74%231%23qs61oopr65q84618o9s6qn35o88509ro%23ubzrcntr
+
+
+#EXTINF:-1 tvg-name="Rock LAt" tvg-id="Rock LAt" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/175/rock-pop-latino.ea0681a4.jpg" group-title="RADIOS",Rock LAt
+https://stream.zeno.fm/cxvdz60vs6duv
+
+#EXTINF:-1 tvg-name="rock90" tvg-id="rock90" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/SJwbwrj4p8.jpg" group-title="RADIOS",rock90
+https://stream.zeno.fm/aaxwtg4w6x1uv
+
+
+#EXTINF:-1 tvg-name="NOVENTERA" tvg-id="NOVENTERA" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/743/la-noventera.f257e89d.jpg" group-title="RADIOS",NOVENTERA
+https://host.gometri.com/proxy/lanoventera/stream
+#EXTINF:-1 tvg-name="VIEJITAS" tvg-id="VIEJITAS" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/203/stream-latina.3bdd8b22.jpg" group-title="RADIOS",VIEJITAS
+https://live.streamthe.world/viejitas
+#EXTINF:-1 tvg-name="Latina" tvg-id="Latina" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/835/fm-latina-chile-891.3c76f238.png" group-title="RADIOS",Latina
+https://jm8n.com/proxy/radiofmlatina/stream
+#EXTINF:-1 tvg-name="80s" tvg-id="N80s" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/564/generacion-80s-90s-neltume-chile-radio.385999b0.jpg" group-title="RADIOS",80s
+https://stream.zeno.fm/5vedn17qjpnuv
+#EXTINF:-1 tvg-name="Retro" tvg-id="Retro" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/761/recuerdos-retro.2ee859ec.png" group-title="RADIOS",Retro
+https://sonic.portalfoxmix.cl/8226/stream
+#EXTINF:-1 tvg-name="señal 90" tvg-id="señal 90" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/764/senal-90.cf21e07c.png" group-title="RADIOS",señal 90
+https://s2.yesstreaming.net:17042/stream
+
+
+#EXTINF:-1 tvg-name="HUNTER" tvg-id="HUNTER" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/568/hunterfm-pagode.0339b319.png" group-title="RADIOS",HUNTER
+https://live.hunter.fm/pagode_normal
+#EXTINF:-1 tvg-name="PAGODE 90" tvg-id="PAGODE 90" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/361/pagode-fm.cce564dd.png" group-title="RADIOS",PAGODE 90
+https://s03.svrdedicado.org:7732/stream
+#EXTINF:-1 tvg-name="RADIO MANIA BRASIL"tvg-id=""tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/radio-mania-br.png"group-title="RADIOS",RADIO MANIA BRASIL
+https://s03.maxcast.com.br:8188/live
+
+
+#EXTINF:-1 tvg-name="Radio Infinita"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/425_Radio_Infinita.png"group-title="RADIOS",Radio Infinita
+https://mdstrm.com/live-stream-playlist/63a066e54ed536087960b550.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Radio Romantica"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/428_Radio_Romantica.png"group-title="RADIOS",Radio Romantica
+https://mdstrm.com/live-stream-playlist/63a0674c1137d408b45d4821.m3u8?PlaylistM3UCL
+
+
+
+
