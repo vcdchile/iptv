@@ -1,8 +1,9 @@
 #EXTM3U
 #EXTSPONSOR: DIREACTIVA|https://raw.githubusercontent.com/vcdchile/iptv/refs/heads/main/dire.jpg|https://direactiva.cl
+#EXTSPONSOR: DIREACTIVA|https://raw.githubusercontent.com/vcdchile/iptv/refs/heads/main/dire.jpg|https://direactiva.cl
 #EXTINF:-1 tvg-name="Montina 88.3" tvg-id="Montina.cl" tvg-logo="https://www.radiomontina.cl/wp-content/uploads/2021/08/logo-montina.png" group-title="RADIOS",Montina 88.3
 https://audio5.tustreaming.cl/8040/stream
-#EXTINF:-1 tvg-name="Inolvidable 89.1" tvg-id="Inolvidable.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/692/inolvidable-fm.7dd599d5.jpg" group-title="RADIOS",Inolvidable 89.1
+#EXTINF:-1 tvg-name="Inolvidable 89.1" tvg-id="Inolvidable.cl" tvg-logo="https://api.radios-chilenas.cl/img/webp/128/sb97a8s3q?v=1" group-title="RADIOS",Inolvidable 89.1
 https://hallstreaming.com/listen/inolvidable_online/stream
 #EXTINF:-1 tvg-name="Favorita 89.9" tvg-id="Favorita.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/685/radio-favorita-fm.c001db1a.png" group-title="RADIOS",Favorita 89.9
 https://zeus.miradio.pro/hls/favorita/aac_hifi.m3u8
@@ -10,7 +11,7 @@ https://zeus.miradio.pro/hls/favorita/aac_hifi.m3u8
 https://mdstrm.com/audio/637f68ddce4b1208597d8a86/icecast.audio
 #EXTINF:-1 tvg-name="Condell 92.7" tvg-id="Condell.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/453/radio-condell-927-fm.9c3f24fb.png" group-title="RADIOS",Condell 92.7
 https://zeus.miradio.pro/radio/8090/stream
-#EXTINF:-1 tvg-name="Estación 1 93.3" tvg-id="Estacion1.cl" tvg-logo="https://www.radioestacion1.cl/wp-content/uploads/2022/04/logo-estacion1.png" group-title="RADIOS",Estación 1 93.3
+#EXTINF:-1 tvg-name="Estación 1 93.3" tvg-id="Estacion1.cl" tvg-logo="https://api.radios-chilenas.cl/img/webp/128/k3je4y6nv?v=1" group-title="RADIOS",Estación 1 93.3
 https://sonic.portalfoxmix.cl/8218/stream
 #EXTINF:-1 tvg-name="Tropical Latina 95.5" tvg-id="TropicalLatina.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/643/radio-rtl.02aba817.png" group-title="RADIOS",Tropical Latina 95.5
 https://radio.mediadev.cl/radio/8070/rtlcurico
@@ -30,9 +31,9 @@ https://sonicstream-puntual.grupozgh.cl/8196/stream
 http://sonando.us.digitalproserver.com/carnaval_curico.aac
 #EXTINF:-1 tvg-name="VLN Radio 105.7" tvg-id="VLNRadio.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/384/vln-radio-1057-fm.addf7a5b.jpg" group-title="RADIOS",VLN Radio 105.7
 https://sonando-us.digitalproserver.com/vln_lo
-#EXTINF:-1 tvg-name="Alfaomega 106.5" tvg-id="Alfaomega.cl" tvg-logo="https://www.radioalfaomega.cl/wp-content/uploads/2021/04/logo-alfaomega.png" group-title="RADIOS",Alfaomega 106.5
+#EXTINF:-1 tvg-name="Alfaomega 106.5" tvg-id="Alfaomega.cl" tvg-logo="https://radios-online.cl/storage/radios/4994/6729/conversions/uzchvduk5DVRdP9xFpk46f0BaGig1p-metaMjkyLnBuZw==--lg.webp" group-title="RADIOS",Alfaomega 106.5
 https://radio-r-5.relay.goword.su/c/jvQfMXIgCKY1jqcSkt7fcw
-#EXTINF:-1 tvg-name="FM PLUS RADIO" tvg-id="FMPlus.cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/FM_Plus_Chile_Logo_%282025%29.png" group-title="RADIOS",FM PLUS CHILE
+#EXTINF:-1 tvg-name="FM PLUS RADIO" tvg-id="FMPlus.cl" tvg-logo="https://cdn.instant.audio/images/logos/emisora-cl/plus-fm-antofagasta.png" group-title="RADIOS",FM PLUS CHILE
 https://conectapp.misradios.cl/radio/fmplus.mp3
 #EXTINF:-1 tvg-name="90 mix" tvg-id="90 mix" tvg-logo="https://cdn.instant.audio/images/logos/emisoras-com-mx/90s-dance-by-mix.png" group-title="RADIOS",90 mix
 https://18543.live.streamtheworld.com/ACIR11_S01_SC
