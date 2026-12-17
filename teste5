@@ -3,7 +3,7 @@
 #EXTSPONSOR: DIREACTIVA|https://raw.githubusercontent.com/vcdchile/iptv/refs/heads/main/dire.jpg|https://direactiva.cl
 #EXTINF:-1 tvg-name="Montina 88.3" tvg-id="Montina.cl" tvg-logo="https://cdn.instant.audio/images/logos/emisora-cl/montina-curico.png" group-title="RADIOS",Montina 88.3
 https://audio5.tustreaming.cl/8040/stream
-#EXTINF:-1 tvg-name="Inolvidable 89.1" tvg-id="Inolvidable.cl" tvg-logo="https://api.radios-chilenas.cl/img/webp/128/sb97a8s3q?v=1" group-title="RADIOS",Inolvidable 89.1
+#EXTINF:-1 tvg-name="Inolvidable 89.1" tvg-id="Inolvidable.cl" tvg-logo="https://radioinolvidablefm.cl/wp-content/uploads/2025/03/logo-2025.jpg" group-title="RADIOS",Inolvidable 89.1
 https://hallstreaming.com/listen/inolvidable_online/stream
 #EXTINF:-1 tvg-name="Favorita 89.9" tvg-id="Favorita.cl" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/685/radio-favorita-fm.c001db1a.png" group-title="RADIOS",Favorita 89.9
 https://zeus.miradio.pro/hls/favorita/aac_hifi.m3u8
@@ -35,11 +35,11 @@ https://radio-r-5.relay.goword.su/c/jvQfMXIgCKY1jqcSkt7fcw
 https://conectapp.misradios.cl/radio/fmplus.mp3
 #EXTINF:-1 tvg-name="90 mix" tvg-id="90 mix" tvg-logo="https://cdn.instant.audio/images/logos/emisoras-com-mx/90s-dance-by-mix.png" group-title="RADIOS",90 mix
 https://18543.live.streamtheworld.com/ACIR11_S01_SC
-#EXTINF:-1 tvg-name="9club 80" tvg-id="club 80" tvg-logo="https://radios-online.cl/storage/radios/25675/72102/conversions/KxxQoPKbyU4xc9hvQTuugeWTQaJgHa-metabGF0aW5vX2hpdHMucG5n--lg.webp" group-title="RADIOS",club 80
-https://stream.radioclub80.cl:8012/live.mp3
+#EXTINF:-1 tvg-name="fiesta latina" tvg-id="fiesta latina" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/3rbyh8mx7kmv.png" group-title="RADIOS",Fiesta Latina
+https://latinafiesta.ice.infomaniak.ch/latinafiesta.mp3
 #EXTINF:-1 tvg-name="pop latino" tvg-id="pop latino" tvg-logo="https://static-media.streema.com/media/cache/7b/5e/7b5e0c5c2bed2eef8a222e08a607331c.jpg" group-title="RADIOS",pop latino
-https://stream.zeno.fm/r2w78rxz3ueuv" group-title="RADIOS",Estación 1 93.3
-https://sonic.portalfoxmix.cl/8218/stream
+https://stream.zeno.fm/r2w78rxz3ueuv
+
 
 
 #EXTINF:-1 tvg-name="90s" tvg-id="90s" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/a9a7sa34nvbw.png" group-title="RADIOS",90s
@@ -55,8 +55,10 @@ https://stream.zeno.fm/aaxwtg4w6x1uv
 
 #EXTINF:-1 tvg-name="NOVENTERA" tvg-id="NOVENTERA" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/743/la-noventera.f257e89d.jpg" group-title="RADIOS",NOVENTERA
 https://host.gometri.com/proxy/lanoventera/stream
+#EXTINF:-1 tvg-name="VIEJITAS" tvg-id="VIEJITAS" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/652/viejitas-pero-sabrosas-radio.dcbc672d.jpg" group-title="RADIOS",VIEJITAS
+https://live.baladasclasicas.com/listen/baladas_clasicas_y_viejitas/stream
 #EXTINF:-1 tvg-name="VIEJITAS" tvg-id="VIEJITAS" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/203/stream-latina.3bdd8b22.jpg" group-title="RADIOS",VIEJITAS
-https://live.streamthe.world/viejitas
+https://stream.zeno.fm/ca7zdiczwcauv
 #EXTINF:-1 tvg-name="Latina" tvg-id="Latina" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/835/fm-latina-chile-891.3c76f238.png" group-title="RADIOS",Latina
 https://jm8n.com/proxy/radiofmlatina/stream
 #EXTINF:-1 tvg-name="80s" tvg-id="N80s" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/564/generacion-80s-90s-neltume-chile-radio.385999b0.jpg" group-title="RADIOS",80s
