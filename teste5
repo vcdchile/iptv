@@ -1,9 +1,8 @@
 #EXTM3U
 #EXTSPONSOR: DIREACTIVA|https://raw.githubusercontent.com/vcdchile/iptv/refs/heads/main/dire.jpg|https://direactiva.cl
-#EXTSPONSOR: DIREACTIVA|https://raw.githubusercontent.com/vcdchile/iptv/refs/heads/main/dire.jpg|https://direactiva.cl
 
 #EXTINF:-1 tvg-name="TVN3"tvg-id="1"tvg-logo="https://cdn.m3u.cl/logo/1437_TVN3.png"group-title="NACIONALES",TVN3
-http://138.121.15.230:9002/TVN/index.m3u8
+https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8
 #EXTINF:-1 tvg-name="Mega op3"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/455_Mega.png"group-title="NACIONALES",Mega op3
 https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="CHV op1"tvg-id=""tvg-logo="https://cdn.m3u.cl/logo/1153_CHV.png"group-title="NACIONALES",CHV op1
